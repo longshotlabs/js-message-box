@@ -41,11 +41,11 @@
     "test:watch": "node --test --watch src/*.test.ts"
   },
   "devDependencies": {
-    "@types/node": "^26.2.0",
-    "expect": "^30.4.1",
-    "oxfmt": "^0.72.0",
-    "oxlint": "^1.78.0",
-    "semantic-release": "25.0.9",
+    "@types/node": "^26.6.11",
+    "expect": "^30.5.2",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "semantic-release": "26.0.1",
     "typescript": "^7.0.2"
   },
   "browserslist": "> 0.5%, last 2 versions, Firefox ESR, not dead",
@@ -67,6 +67,6 @@
     "tagFormat": "${version}"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   }
 }
