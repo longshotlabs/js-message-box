@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
     "allowImportingTsExtensions": true,
+    "declaration": true,
     "forceConsistentCasingInFileNames": true,
     "rewriteRelativeImportExtensions": true,
     "strict": true,
