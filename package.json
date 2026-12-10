@@ -37,7 +37,7 @@
     "lint:fix": "oxlint --fix . && oxfmt --write .",
     "prepublishOnly": "npm run test:build",
     "test": "node --test src/*.test.ts",
-    "test:build": "npm run build && node scripts/test-build.cjs",
+    "test:build": "npm run build && node scripts/test-build.cjs && tsc -p scripts/test-types",
     "test:watch": "node --test --watch src/*.test.ts"
   },
   "devDependencies": {

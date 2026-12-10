@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "types": []
+  },
+  "files": ["commonjs.cts"]
+}
